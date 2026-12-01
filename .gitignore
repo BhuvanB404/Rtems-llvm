@@ -1,0 +1,7 @@
+build/
+sources/
+*.log
+*.o
+*.a
+*.exe
+.DS_Store
